@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Units</title>
+    <style>
+        html,body{
+            /* by default font-size of html is 16px */
+            /* font-size: 30px; */
+            margin: 0;
+            padding: 0;
+        }
+        /* #parent{
+            width: 300px;
+            height: 300px; */
+            /* width: 5cm;
+            height: 5cm; */
+            /* background-color: aquamarine;
+        } */
+        /* #child{ */
+            /* width: 50%;
+            height: 50%;
+            background-color: rgb(128, 7, 7); */
+            /* font-size: 20px; */
+        /* } */
+
+
+        #child{
+            /* width: 100vw;
+            height: 100vh; */
+
+            /* width: 50vmin; */
+              width: 50vmax;
+            height: 200px;
+            background-color: aquamarine;
+        }
+    </style>
+</head>
+<body>
+    
+    <div id="parent">
+        <div id="child">Child</div>
+    </div>
+</body>
+</html>

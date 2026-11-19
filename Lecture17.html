@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Queries</title>
+    <style>
+        #media{
+            background-color: brown;
+            width: 200px;
+            height: 200px;
+            border: 2px solid black;
+        }
+        /* Media Query  */
+        /* For less than 500px screen size */
+        /* @media (max-width:500px){
+
+            #media{
+                background-color: yellowgreen;
+                border: 5px solid red;
+            }
+
+        } */
+
+
+        /* For greater than 500px screen size */
+          /* @media (min-width:500px){
+
+            #media{
+                background-color: yellowgreen;
+                border: 5px solid red;
+            }
+
+        } */
+
+
+            @media (min-width:500px) and (max-width:800px){
+
+            #media{
+                background-color: yellowgreen;
+                border: 5px solid red;
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <div id="media">
+        Media Query
+    </div>
+    
+</body>
+</html>

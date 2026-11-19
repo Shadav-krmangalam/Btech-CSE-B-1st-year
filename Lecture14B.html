@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #parent{
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            grid-template-rows: 100px 1fr 100px;
+            height: 500px;
+            row-gap: 20px;
+            column-gap: 10px;
+            /* gap: 10px; */
+        }
+        #head{
+            background-color: rgb(105, 194, 194);
+            grid-column: 1/3;
+        }
+        #side{
+              background-color: rgb(105, 108, 194);
+        }
+        #main{
+              background-color: rgb(194, 105, 176);
+        }
+
+        #footer{
+              background-color: rgb(129, 194, 105);
+              grid-column: 1/3;
+        }
+    </style>
+</head>
+<body>
+    <div id="parent">
+        <div id="head">Header</div>
+        <div id="side">Sidebar</div>
+        <div id="main">Main</div>
+        <div id="footer">Footer</div>
+    </div>
+</body>
+</html>
