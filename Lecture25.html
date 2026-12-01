@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scope</title>
+</head>
+<body>
+    
+   <script>
+     //alert("Hello this is alert")
+    //  prompt("What is your name ?")
+    
+   
+
+
+    // {
+    // var a = 10;
+    // let b = 20;
+    // const c = 30;
+
+    // }
+    // function dummy(){
+    //      var a = 10;
+    // let b = 20;
+    // const c = 30;
+
+    // }
+
+//Global Scope
+    //  var a = 10;
+    // let b = 20;
+    // const c = 30;
+
+    //Local or Function Scope
+//     function dummy(){
+
+       
+
+//          {
+//          var a = 10;
+//          let b = 20;
+//          const c = 30;
+//          }
+      
+    
+//   console.log(a)
+//   console.log(b,c) 
+
+//     }
+
+   
+
+//     dummy()
+
+
+
+// let a = 50;
+
+
+// console.log(a)
+
+// function temp(){
+//     // console.log(a)
+//     // let a = 20;
+    
+//     {
+//     console.log(a)
+//     }
+//     console.log(a)
+// }
+// temp()
+// console.log(a)
+
+
+
+// let a =20;
+
+// function dummy(){
+//     let a = 50;
+//     console.log(a)
+// }
+// console.log(a);
+// dummy()
+
+
+//Closures
+
+
+  function outer(){
+    let count = 0;
+    function inner(){
+      count++;
+      console.log(count)
+    }
+    return inner;
+  }
+
+  let counter = outer();
+//   let counter =   function inner(){
+//       count++;
+//       console.log(count)
+//     }
+    counter()
+    counter()
+    counter()
+
+   </script>
+</body>
+</html>
