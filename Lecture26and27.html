@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Callback & Higher order function</title>
+</head>
+<body>
+    <script>
+
+        // function btech(bca){
+        //     //Higher Order Function h bhai tu
+        //     console.log("hello i m normal Fn.")
+        //     bca()
+          
+        // }
+
+        // function bca(){
+        //     //callback function h bhai tu lekin disappoint mat ho
+        //     console.log("hello I m callback fn.")
+        // }
+
+        // btech(bca)
+// bca=A
+// bca=alex
+        // normal()
+        // callback()
+        // A()
+        // B()
+
+
+
+        function A(B,C){
+            console.log("Hello,i m A")
+          
+            // function dummy(){
+            //     console.log("dummy")
+            // }
+
+            // return dummy;
+
+            B()
+            C()
+        }
+
+        function B(){
+            console.log("Hello , This is B")
+
+        }
+
+        function C(){
+            console.log("Hello, This is something which i cant say in public")
+
+        }
+
+        A(B,C);
+    </script>
+</body>
+</html>
